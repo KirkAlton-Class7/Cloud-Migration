@@ -1,0 +1,18 @@
+revision: b6e445d4443f75a09a586a32d6a8a4f7f459195a
+total: 32
+root_landmarks:
+  - README.md
+  - main.tf
+  - outputs.tf
+  - variables.tf
+file_groups:
+  - extension: .tf
+    count: 25
+    kind: Terraform
+  - extension: .md
+    count: 1
+    kind: Markdown
+  - extension: .sh
+    count: 1
+    kind: shell
+reproduce: git ls-tree -r --name-only <revision>
